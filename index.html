@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Language → Sentence + Voice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>✋ Sign → Sentence + Voice 🔊</h1>
+
+  <video id="video" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+
+  <h2 id="gesture">Gesture: Detecting...</h2>
+  <h2 id="output">Sentence: </h2>
+
+  <button onclick="toggleVoice()">Toggle Voice</button>
+  <button onclick="clearSentence()">Clear</button>
+  <button onclick="speak(sentence)">Speak Again</button>
+  <button onclick="deleteLastWord()">Delete Last Word</button>
+
+  <!-- MediaPipe -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
